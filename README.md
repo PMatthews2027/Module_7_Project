@@ -160,5 +160,22 @@ This folder contains the SQL and report template for the performance experiment 
 
 ## Important limitations
 - Actual plans and timing results depend on the user's MySQL version, data, server configuration, and hardware. They cannot be generated truthfully without running against the user's MySQL instance.
+
+## Program Check
+### 1. How much RAM do you have?
+   16.0 GB DDR4
+### 2. What CPU are you running?
+   Intel(R) Core(TM) i7-10750HCPU @ 2.60GHz
+### 3. What version OS are you running
+   10.0.26300 N/A Build 26300
+### 4. What version of MySQL are you running
+   8.0.46
+### 5. What version of Python/Java are you running?
+   Python 3.15.2
+### 6. What version connector are you running?
+   Version: 26.10.0
+
+
+   
 - The test set focuses on the principal SELECT operations in the four required procedures. The procedures also contain INSERT, UPDATE, DELETE, and control-flow statements; those are not independently measured with `EXPLAIN ANALYZE` because it is a SELECT execution-analysis command.
 - Run the initial tests before adding the constraint. If the unique constraint has already been added, restore the original Phase One schema/data or rebuild the database before collecting a valid baseline.
